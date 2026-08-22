@@ -1,14 +1,14 @@
 <h1 align="center">Seja bem vindo ao meu perfil👋</h1>
 
 <p align="center">
-  <em>Desenvolvedor full-stack · FIAP ADS · Caminhando pra cybersec</em>
+  <em>Desenvolvedor com foco em Backend · FIAP ADS · Caminhando pra cybersec</em>
 </p>
 
 ---
 
 ### 🧑‍💻 Sobre mim
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas na FIAP** e desenvolvedor full-stack com foco em **React + TypeScript** no frontend e **Java/Quarkus** e **PYTHON** no backend. Atualmente construo soluções que vão de plataformas sociais a integrações de ERP, sempre com atenção a arquitetura limpa, boas práticas de segurança e impacto real no usuário final.
+Sou estudante de **Análise e Desenvolvimento de Sistemas na FIAP** e desenvolvedor full-stack com foco em **React + TypeScript** no frontend e **Java - Quarkus/Spring** e **PYTHON** no backend. Atualmente construo soluções que vão de plataformas sociais a integrações de ERP, sempre com atenção a arquitetura limpa, boas práticas de segurança e impacto real no usuário final.
 
 A longo prazo, sigo um caminho que une desenvolvimento e **cibersegurança** — pensando em sistemas não só pelo que entregam, mas pelo que protegem.
 
