@@ -27,7 +27,7 @@ A longo prazo, sigo um caminho que une desenvolvimento e **cibersegurança** —
 ### 🛠 Stack principal
 
 **Frontend** · React · TypeScript · Tailwind CSS · Vite 
-**Backend** · Java · Quarkus · Python · Node.js
+**Backend** · Java · Quarkus/Spring · Python · Node.js · C# e .NET
 **Banco de dados** · Oracle · PostgreSQL
 **Ferramentas** · Git · Docker · n8n · Render · Vercel
 
@@ -39,7 +39,7 @@ A longo prazo, sigo um caminho que une desenvolvimento e **cibersegurança** —
   <a href="https://www.linkedin.com/in/pedro-henrique-falchi-4ab4b937b" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="mailto:peeh.falchi@gmail.com">
+  <a href="mailto:pedrofalchi.profissional@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </p>
