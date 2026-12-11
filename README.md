@@ -27,10 +27,15 @@ A longo prazo, sigo um caminho que une desenvolvimento e **cibersegurança**: pe
 ## 🛠️ Stack principal
 
 **Frontend:** React · TypeScript · JavaScript · Tailwind CSS · Vite · HTML · CSS
+
 **Backend:** Java · Quarkus/Spring · Python · FastAPI · APIs REST
+
 **Banco de dados:** SQL · Oracle · PostgreSQL
+
 **Cloud & DevOps:** Docker · AWS (Cloud Practitioner) · Git · GitHub · Render · Vercel
+
 **IoT & Automação:** ESP32/Arduino · n8n · MCP (Model Context Protocol)
+
 
 ## 📚 Aprendendo / Explorando
 
