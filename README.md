@@ -16,7 +16,7 @@ A longo prazo, sigo um caminho que une desenvolvimento e **cibersegurança**: pe
 
 🦷 **[Plataforma StartUpados -> Turma do Bem](#)** — sistema full-stack em produção para uma ONG que oferece tratamento odontológico gratuito para jovens em vulnerabilidade social e mulheres vítimas de violência em mais de 17 países. React 19 + TypeScript no front, Java/Quarkus + Oracle no back, com integração WhatsApp via n8n e modelo de ML para priorização de pacientes. *[Aplicação ao vivo →](#)*
 
-💡 **Tô Bem** — protótipo de **lâmpada inteligente (IoT)** que monitora idosos que moram sozinhos: sensores de presença em ESP32 detectam ausência de movimento por longos períodos e disparam um alerta para os familiares. Projeto full-stack em equipe, com backend em Java, aplicativo mobile e banco Oracle.
+💡 **[Tô Bem](#)** (https://github.com/To-Bem/IoT)* — protótipo de **lâmpada inteligente (IoT)** que monitora idosos que moram sozinhos: sensores de presença em ESP32 detectam ausência de movimento por longos períodos e disparam um alerta para os familiares. Projeto full-stack em equipe, com backend em Java, aplicativo mobile e banco Oracle.
 
 🛒 **EcommAPI** — integração em Python entre a API de um fornecedor e o ERP Bling para automação de operações de e-commerce, com sync de estoque e camada MCP com revisão humana para alterações de preço.
 
