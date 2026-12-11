@@ -45,7 +45,7 @@ C# e .NET · Angular · Kubernetes · Ferramentas de cibersegurança (Linux/Kali
 
 ## 📫 Onde me encontrar
 
-[LinkedIn](#) · [Email](#)
+[LinkedIn](www.linkedin.com/in/pedro-henrique-falchi-4ab4b937b) · [Email](pedrofalchi.profissional@gmail.com)
 
 ---
 
