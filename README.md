@@ -12,34 +12,54 @@ A longo prazo, sigo um caminho que une desenvolvimento e **cibersegurança**: pe
 
 ---
 
-## 🚀 No que estou trabalhando
+## 🚀 Projetos em destaque
 
-🦷 **[Plataforma StartUpados -> Turma do Bem](#)** — sistema full-stack em produção para uma ONG que oferece tratamento odontológico gratuito para jovens em vulnerabilidade social e mulheres vítimas de violência em mais de 17 países. React 19 + TypeScript no front, Java/Quarkus + Oracle no back, com integração WhatsApp via n8n e modelo de ML para priorização de pacientes. *[Aplicação ao vivo →](#)*
+🦷 **[Plataforma Turma do Bem](https://github.com/Start-Upados/Front_TdB)** — sistema full-stack **em produção** para uma ONG que oferece tratamento odontológico gratuito a jovens em vulnerabilidade social e a mulheres vítimas de violência, em mais de 17 países. React 19 + TypeScript no front, Java/Quarkus + Oracle no back, integração com WhatsApp via n8n e modelo de ML para priorização de pacientes. — **[Acessar aplicação →](https://startupados.com.br)**
 
-💡 **[Tô Bem](#)** (https://github.com/To-Bem/IoT)* — protótipo de **lâmpada inteligente (IoT)** que monitora idosos que moram sozinhos: sensores de presença em ESP32 detectam ausência de movimento por longos períodos e disparam um alerta para os familiares. Projeto full-stack em equipe, com backend em Java, aplicativo mobile e banco Oracle.
+💡 **[Tô Bem](https://github.com/To-Bem/IoT)** — protótipo de **lâmpada inteligente (IoT)** que monitora idosos que moram sozinhos: sensores de presença em ESP32 detectam ausência de movimento por longos períodos e disparam um alerta para os familiares. Projeto full-stack em equipe, com backend em Java, app mobile e banco Oracle.
 
-🛒 **EcommAPI** — integração em Python entre a API de um fornecedor e o ERP Bling para automação de operações de e-commerce, com sync de estoque e camada MCP com revisão humana para alterações de preço.
+🛒 **[EcommAPI](https://github.com/pedrofalchi-fullstack/EcommAPI)** — integração em Python entre a API de um fornecedor e o ERP Bling para automação de operações de e-commerce, com sincronização de estoque e camada de IA (MCP) com revisão humana para sugestões de preço.
 
-🤖 **Projetos de Machine Learning** — classificadores supervisionados para problemas reais (priorização de atendimentos sociais, churn em telco), com deploy como APIs REST.
+🤖 **[Machine Learning](https://github.com/Start-Upados/ML_TdB)** — classificadores supervisionados para problemas reais (priorização de atendimentos sociais, churn em telco), servidos como APIs REST.
 
 ---
 
-## 🛠️ Stack principal
+## 🛠️ Stack
 
-**Frontend:** React · TypeScript · JavaScript · Tailwind CSS · Vite · HTML · CSS
+**Frontend**
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-**Backend:** Java · Quarkus/Spring · Python · FastAPI · APIs REST
+**Backend**
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Quarkus](https://img.shields.io/badge/Quarkus-4695EB?style=for-the-badge&logo=quarkus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
-**Banco de dados:** SQL · Oracle · PostgreSQL
+**Banco de dados & Cloud**
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-**Cloud & DevOps:** Docker · AWS (Cloud Practitioner) · Git · GitHub · Render · Vercel
+**IoT & Automação**
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 
-**IoT & Automação:** ESP32/Arduino · n8n · MCP (Model Context Protocol)
+---
 
+## 📊 GitHub em números
 
-## 📚 Aprendendo / Explorando
-
-C# e .NET · Angular · Kubernetes · Ferramentas de cibersegurança (Linux/Kali)
+![Estatísticas](https://github-readme-stats.vercel.app/api?username=pedrofalchi-fullstack&show_icons=true&theme=tokyonight&hide_border=true)
+![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=pedrofalchi-fullstack&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
